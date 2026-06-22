@@ -1,0 +1,6 @@
+transaction_id,company_or_merchant,cost,item_description
+TXN1001,AWS,45.00,Monthly cloud hosting for staging environment
+TXN1002,Courtyard Marriott,150.00,Lodging for tech conference presentation
+TXN1003,Steam Games,80.00,Team building video game licenses
+TXN1004,GitHub,25.00,Team copilot seats
+TXN1005,Target,115.45,Office snacks and breakdown coffee pods

@@ -1,0 +1,13 @@
+{
+    "max_amount_threshold": 100.00,
+    "approved_vendors": [
+        "AWS",
+        "GitHub",
+        "Vercel",
+        "OpenAI",
+        "Google Cloud",
+        "Slack",
+        "Zoom",
+        "Microsoft"
+    ]
+}
