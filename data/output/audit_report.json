@@ -1,0 +1,42 @@
+{
+    "meta": {
+        "total_transactions": 5,
+        "approved": 2,
+        "rejected": 0,
+        "system_errors": 0
+    },
+    "transactions": [
+        {
+            "transaction_id": "TXN1001",
+            "vendor": "AWS",
+            "amount": 45.0,
+            "description": "Monthly cloud hosting for staging environment",
+            "audit_status": "APPROVED",
+            "flag_reasons": [],
+            "final_status": "APPROVED",
+            "executive_reasoning": "Automatically approved by pre-defined corporate rules."
+        },
+        {
+            "transaction_id": "TXN1004",
+            "vendor": "GitHub",
+            "amount": 25.0,
+            "description": "Team copilot seats",
+            "audit_status": "APPROVED",
+            "flag_reasons": [],
+            "final_status": "APPROVED",
+            "executive_reasoning": "Automatically approved by pre-defined corporate rules."
+        },
+        {
+            "status": "APPROVED_WITH_EXCEPTION",
+            "reasoning": "Lodging at a Courtyard Marriott for a tech conference presentation is an acceptable business travel expense."
+        },
+        {
+            "status": "REJECTED",
+            "reasoning": "The expense is for video game licenses from a gaming vendor, which is explicitly listed as a violation in the corporate guidelines, despite the 'team building' description."
+        },
+        {
+            "status": "APPROVED_WITH_EXCEPTION",
+            "reasoning": "The purchase of office snacks and coffee pods, although from a general retailer, is clearly for office use and supports the workspace environment, aligning with acceptable workspace provisions."
+        }
+    ]
+}
